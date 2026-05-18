@@ -2,7 +2,7 @@
 
 **Este é um projeto de análise comparativa que investiga o desempenho e comportamento de diferentes implementações e configurações de Máquinas de Vetores de Suporte (Support Vector Machines - SVM) em problemas de classificação. O projeto apresenta um pipeline completo de análise explorando kernels diferentes, hiperparâmetros variados e métricas de desempenho para identificar qual abordagem oferece os melhores resultados em diferentes cenários de dados.**
 
-## 🛠️ Tecnologias e Bibliotecas Utilizadas
+## Tecnologias e Bibliotecas Utilizadas
 
 | Biblioteca/Ferramenta | Versão | Propósito | Badge |
 |---|---|---|---|
@@ -15,7 +15,7 @@
 | GridSearchCV | `1.6.1` | Otimização de hiperparâmetros | ![GridSearchCV](https://img.shields.io/badge/GridSearchCV-1.6.1-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) |
 | Python | `3.12` | Linguagem principal do projeto | ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=for-the-badge&logo=python&logoColor=white) |
 
-## 📊 Objetivos do Projeto
+## Objetivos do Projeto
 
 1. **Comparar kernels diferentes** - Explorar comportamento de kernels linear, RBF, polinomial e sigmoid
 2. **Otimizar hiperparâmetros** - Encontrar configurações ideais de C, gamma e grau
@@ -23,7 +23,7 @@
 4. **Identificar padrões** - Determinar qual abordagem é melhor para diferentes tipos de dados
 5. **Visualizar resultados** - Gerar gráficos comparativos e matrizes de confusão
 
-## 🔍 Desenvolvimento do Projeto
+## Desenvolvimento do Projeto
 
 ### 1 - Importação de Bibliotecas e Carregamento de Dados
 
@@ -82,7 +82,7 @@
 * Recomendações de uso para cada kernel
 * Conclusões sobre qual SVM é mais adequado para o problema
 
-## 📈 Estrutura do Projeto
+## Estrutura do Projeto
 
 ```
 DueloSVM/
@@ -93,7 +93,7 @@ DueloSVM/
 └── resultados/                            # Gráficos e visualizações gerados
 ```
 
-## 🚀 Como Executar
+## Como Executar
 
 ### Pré-requisitos
 - Python 3.7+
@@ -125,7 +125,7 @@ jupyter notebook
 # Execute as células sequencialmente (Shift + Enter)
 ```
 
-## 💡 O que você obterá ao executar este projeto
+## O que você obterá ao executar este projeto
 
 - ✅ Comparação visual entre diferentes kernels SVM
 - ✅ Matrizes de confusão e métricas de desempenho
@@ -134,7 +134,7 @@ jupyter notebook
 - ✅ Tabelas comparativas de desempenho
 - ✅ Recomendações práticas para aplicação em novos problemas
 
-## 🎯 Insights sobre SVM
+## Insights sobre SVM
 
 ### Por que comparar diferentes kernels?
 
@@ -166,7 +166,7 @@ jupyter notebook
 | Grande volume de dados | Linear ou RBF simples | Eficiência computacional |
 | Dados com padrões polinomiais | Polinomial | Captura específica |
 
-## 📝 Dependências
+## Dependências
 
 Crie um arquivo `requirements.txt` com:
 
@@ -180,17 +180,17 @@ plotly==6.0.0
 jupyter==1.0.0
 ```
 
-## 👨‍💻 Autor
+## Autor
 
 **GrizzoHenrique**
 
 Este projeto faz parte dos estudos contínuos em Machine Learning e análise comparativa de algoritmos de classificação.
 
-## 📄 Licença
+## Licença
 
 Este projeto está disponível sob licença MIT. Sinta-se livre para usar, modificar e distribuir conforme necessário.
 
-## 🔗 Referências e Recursos
+## Referências e Recursos
 
 - [Documentação Scikit-Learn SVM](https://scikit-learn.org/stable/modules/svm.html)
 - [Support Vector Machines - Explicação Completa](https://towardsdatascience.com/support-vector-machine-introduction-to-machine-learning-algorithms-934a444fca47)
@@ -199,5 +199,3 @@ Este projeto está disponível sob licença MIT. Sinta-se livre para usar, modif
 ---
 
 **Última atualização:** 18 de maio de 2026
-
-**Status:** ✅ Projeto Completo
